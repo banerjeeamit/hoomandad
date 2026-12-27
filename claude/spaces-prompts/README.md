@@ -23,11 +23,15 @@ its own user, and build the Space without needing the original conversation.
   are always variables, never hard-coded examples from a real user.
 - State the safety rules inside the prompt (read-only by default, ask before
   sending anything as the user, never invent facts or prices).
+- Changes to this repo follow spec based development: a short spec under
+  `claude/specs/` first, then the change on a branch, merged through a pull
+  request after review.
 
 ## Index
 
-- [muse-newspaper-and-dashboard.md](muse-newspaper-and-dashboard.md): a daily
-  personal newspaper Space (news sections, an AI wire, weather, and a day plan
-  built from inbox and calendar) plus a personal dashboard Space (today at a
-  glance, important mail, open commitments, quick links), refreshed on a daily
-  schedule.
+- [muse-newspaper.md](muse-newspaper.md): a daily personal newspaper Space
+  with news sections, an AI wire, weather, and a day plan built from inbox
+  and calendar, compiled on a daily schedule.
+- [muse-dashboard.md](muse-dashboard.md): a personal dashboard Space with
+  today at a glance, a needs-attention panel, open commitments, and quick
+  links, refreshed daily and whenever its data changes materially.

@@ -35,3 +35,12 @@ its own user, and build the Space without needing the original conversation.
 - [muse-dashboard.md](muse-dashboard.md): a personal dashboard Space with
   today at a glance, a needs-attention panel, open commitments, and quick
   links, refreshed daily and whenever its data changes materially.
+- [muse-holiday-shopping-list.md](muse-holiday-shopping-list.md): a holiday
+  shopping list Space with items by recipient, status, and store, a budget
+  panel, daily price checks, and delivery tracking.
+- [muse-flight-tracker.md](muse-flight-tracker.md): a flight ticket tracker
+  Space with booking cards, live status alerts on material changes only, and
+  fare re-checks against a per-booking baseline.
+- [muse-nfl-season-tracker.md](muse-nfl-season-tracker.md): an NFL team
+  season tracker Space with record, schedule and results, standings, the
+  next game, team leaders, and a news wire, refreshed after every game.
